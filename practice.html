@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <button id="showBtn">show</button>
+    <div id="popup" style="display: none;">
+        <div class="box">
+            <h2>Login</h2>
+
+            <form action="#" method="post">
+                <label for="username">Username:</label><br>
+                <input type="text" id="username" name="username" required><br><br>
+
+                <label for="password">Password:</label><br>
+                <input type="password" id="password" name="password" required><br><br>
+
+                <input type="submit" value="Login">
+            </form>
+            <button id="hideBtn">x</button>
+        </div>
+    </div>
+    <h1>hello</h1>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptatum, dolorum voluptatibus at quis accusantium
+        laborum corporis minima. Cupiditate ratione eos cumque nemo consequuntur, recusandae veniam iure, adipisci
+        impedit, maiores quo.</p>
+
+
+    <script>
+        const showBtn = document.querySelector('#showBtn')
+        const hideBtn = document.querySelector('#hideBtn')
+        const popup = document.querySelector("#popup")
+
+
+        showBtn.addEventListener("click", function () {
+            popup.style.display = "flex"
+        })
+        hideBtn.addEventListener("click", function () {
+            popup.style.display = "none"
+        })
+
+
+
+    </script>
+
+</body>
+
+
+</html>
